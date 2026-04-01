@@ -1,0 +1,28 @@
+[0.250s] Invoking command in '/Users/vyacheslav/ros2_ws/src/variant_8_ros/build/variant_8_ros': PYTHONPATH=/Users/vyacheslav/ros2_ws/src/variant_8_ros/build/variant_8_ros/prefix_override:/Users/vyacheslav/ros2_ws/venv/lib/python3.14/site-packages/colcon_core/task/python/colcon_distutils_commands:/Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/lib/python3.14/site-packages:${PYTHONPATH} SHLVL=2 _=/usr/bin/env /Users/vyacheslav/ros2_ws/venv/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /Users/vyacheslav/ros2_ws/src/variant_8_ros/build/variant_8_ros/build --no-deps symlink_data
+[0.338s] running develop
+[0.356s] running egg_info
+[0.358s] creating variant_8_ros.egg-info
+[0.358s] writing variant_8_ros.egg-info/PKG-INFO
+[0.358s] writing dependency_links to variant_8_ros.egg-info/dependency_links.txt
+[0.358s] writing entry points to variant_8_ros.egg-info/entry_points.txt
+[0.358s] writing requirements to variant_8_ros.egg-info/requires.txt
+[0.358s] writing top-level names to variant_8_ros.egg-info/top_level.txt
+[0.358s] writing manifest file 'variant_8_ros.egg-info/SOURCES.txt'
+[0.363s] reading manifest file 'variant_8_ros.egg-info/SOURCES.txt'
+[0.363s] writing manifest file 'variant_8_ros.egg-info/SOURCES.txt'
+[0.366s] running build_ext
+[0.366s] Creating /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/lib/python3.14/site-packages/variant-8-ros.egg-link (link to .)
+[0.366s] Installing operator_node script to /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/lib/variant_8_ros
+[0.366s] Installing robot_node script to /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/lib/variant_8_ros
+[0.366s] 
+[0.366s] Installed /Users/vyacheslav/ros2_ws/src/variant_8_ros/build/variant_8_ros
+[0.366s] running symlink_data
+[0.366s] creating /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/share/ament_index/resource_index/packages
+[0.366s] symbolically linking /Users/vyacheslav/ros2_ws/src/variant_8_ros/build/variant_8_ros/resource/variant_8_ros -> /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/share/ament_index/resource_index/packages
+[0.367s] symbolically linking /Users/vyacheslav/ros2_ws/src/variant_8_ros/build/variant_8_ros/package.xml -> /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/share/variant_8_ros
+[0.367s] creating /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/share/variant_8_ros/launch
+[0.367s] symbolically linking /Users/vyacheslav/ros2_ws/src/variant_8_ros/build/variant_8_ros/launch/system.launch.py -> /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/share/variant_8_ros/launch
+[0.367s] creating /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/share/variant_8_ros/config
+[0.367s] symbolically linking /Users/vyacheslav/ros2_ws/src/variant_8_ros/build/variant_8_ros/config/params.yaml -> /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/share/variant_8_ros/config
+[0.367s] symbolically linking /Users/vyacheslav/ros2_ws/src/variant_8_ros/build/variant_8_ros/config/cyclonedds.xml -> /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/share/variant_8_ros/config
+[0.380s] Invoked command in '/Users/vyacheslav/ros2_ws/src/variant_8_ros/build/variant_8_ros' returned '0': PYTHONPATH=/Users/vyacheslav/ros2_ws/src/variant_8_ros/build/variant_8_ros/prefix_override:/Users/vyacheslav/ros2_ws/venv/lib/python3.14/site-packages/colcon_core/task/python/colcon_distutils_commands:/Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/lib/python3.14/site-packages:${PYTHONPATH} SHLVL=2 _=/usr/bin/env /Users/vyacheslav/ros2_ws/venv/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /Users/vyacheslav/ros2_ws/src/variant_8_ros/build/variant_8_ros/build --no-deps symlink_data

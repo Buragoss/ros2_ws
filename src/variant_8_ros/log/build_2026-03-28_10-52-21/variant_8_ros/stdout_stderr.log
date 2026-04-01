@@ -1,0 +1,26 @@
+running develop
+running egg_info
+creating variant_8_ros.egg-info
+writing variant_8_ros.egg-info/PKG-INFO
+writing dependency_links to variant_8_ros.egg-info/dependency_links.txt
+writing entry points to variant_8_ros.egg-info/entry_points.txt
+writing requirements to variant_8_ros.egg-info/requires.txt
+writing top-level names to variant_8_ros.egg-info/top_level.txt
+writing manifest file 'variant_8_ros.egg-info/SOURCES.txt'
+reading manifest file 'variant_8_ros.egg-info/SOURCES.txt'
+writing manifest file 'variant_8_ros.egg-info/SOURCES.txt'
+running build_ext
+Creating /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/lib/python3.14/site-packages/variant-8-ros.egg-link (link to .)
+Installing operator_node script to /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/lib/variant_8_ros
+Installing robot_node script to /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/lib/variant_8_ros
+
+Installed /Users/vyacheslav/ros2_ws/src/variant_8_ros/build/variant_8_ros
+running symlink_data
+creating /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/share/ament_index/resource_index/packages
+symbolically linking /Users/vyacheslav/ros2_ws/src/variant_8_ros/build/variant_8_ros/resource/variant_8_ros -> /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/share/ament_index/resource_index/packages
+symbolically linking /Users/vyacheslav/ros2_ws/src/variant_8_ros/build/variant_8_ros/package.xml -> /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/share/variant_8_ros
+creating /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/share/variant_8_ros/launch
+symbolically linking /Users/vyacheslav/ros2_ws/src/variant_8_ros/build/variant_8_ros/launch/system.launch.py -> /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/share/variant_8_ros/launch
+creating /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/share/variant_8_ros/config
+symbolically linking /Users/vyacheslav/ros2_ws/src/variant_8_ros/build/variant_8_ros/config/params.yaml -> /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/share/variant_8_ros/config
+symbolically linking /Users/vyacheslav/ros2_ws/src/variant_8_ros/build/variant_8_ros/config/cyclonedds.xml -> /Users/vyacheslav/ros2_ws/src/variant_8_ros/install/variant_8_ros/share/variant_8_ros/config

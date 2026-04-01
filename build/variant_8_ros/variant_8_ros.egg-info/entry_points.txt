@@ -1,0 +1,3 @@
+[console_scripts]
+operator_node = variant_8_ros.operator_node:main
+robot_node = variant_8_ros.robot_node:main

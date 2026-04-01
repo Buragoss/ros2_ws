@@ -1,0 +1,1 @@
+/Users/vyacheslav/ros2_ws/src/variant_8_ros/setup.py

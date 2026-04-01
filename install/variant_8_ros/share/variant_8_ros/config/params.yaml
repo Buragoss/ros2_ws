@@ -1,0 +1,3 @@
+scout_node:
+  ros__parameters:
+    rate_hz: 10.0

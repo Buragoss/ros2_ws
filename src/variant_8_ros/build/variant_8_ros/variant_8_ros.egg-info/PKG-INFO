@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: variant_8_ros
+Version: 0.0.1
+Summary: Вариант 8 — Робот-разведчик (SLAM)
+Maintainer: Student
+Maintainer-email: student@email.com
+License: Apache-2.0
+Requires-Dist: setuptools
+Dynamic: license
+Dynamic: maintainer
+Dynamic: maintainer-email
+Dynamic: requires-dist
+Dynamic: summary

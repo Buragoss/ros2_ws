@@ -1,0 +1,56 @@
+[0.000000] (-) TimerEvent: {}
+[0.000045] (variant_8_ros) JobQueued: {'identifier': 'variant_8_ros', 'dependencies': OrderedDict()}
+[0.000304] (variant_8_ros) JobStarted: {'identifier': 'variant_8_ros'}
+[0.104811] (-) TimerEvent: {}
+[0.209919] (-) TimerEvent: {}
+[0.314991] (-) TimerEvent: {}
+[0.318747] (variant_8_ros) Command: {'cmd': ['/opt/homebrew/Caskroom/miniforge/base/envs/ros_kilted/bin/python3.12', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/variant_8_ros', 'build', '--build-base', '/Users/vyacheslav/ros2_ws/build/variant_8_ros/build', 'install', '--record', '/Users/vyacheslav/ros2_ws/build/variant_8_ros/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/Users/vyacheslav/ros2_ws/src/variant_8_ros', 'env': {'TERM_PROGRAM': 'Apple_Terminal', 'PROJ_DATA': '/opt/homebrew/Caskroom/miniforge/base/envs/ros_kilted/share/proj', 'SHELL': '/bin/zsh', 'TERM': 'xterm-256color', 'HOMEBREW_REPOSITORY': '/opt/homebrew', 'TMPDIR': '/var/folders/0h/c3dyj32d0xg45z28l6y71xjc0000gn/T/', 'CONDA_SHLVL': '1', 'CONDA_PROMPT_MODIFIER': '(ros_kilted)', 'TERM_PROGRAM_VERSION': '466', 'GSETTINGS_SCHEMA_DIR_CONDA_BACKUP': '', 'ROS_PYTHON_VERSION': '3', 'ROS_VERSION': '2', 'TERM_SESSION_ID': '6CBB9625-5066-446C-AA6C-7D8969652DC4', 'AMENT_PREFIX_PATH': '/opt/homebrew/Caskroom/miniforge/base/envs/ros_kilted', '_CONDA_EXE': '/opt/homebrew/Caskroom/miniforge/base/bin/conda', 'USER': 'vyacheslav', 'CONDA_EXE': '/opt/homebrew/Caskroom/miniforge/base/bin/conda', 'SSH_AUTH_SOCK': '/private/tmp/com.apple.launchd.33eaSHl3Xg/Listeners', '__CF_USER_TEXT_ENCODING': '0x1F5:0x7:0x31', 'ROS_OS_OVERRIDE': 'conda:osx', 'MAMBA_EXE': '/Users/vyacheslav/.local/bin/micromamba', '_CE_CONDA': '', 'PATH': '/opt/homebrew/Caskroom/miniforge/base/envs/ros_kilted/opt/rviz_ogre_vendor/bin:/opt/homebrew/Caskroom/miniforge/base/envs/ros_kilted/bin:/opt/homebrew/Caskroom/miniforge/base/condabin:/opt/homebrew/bin:/opt/homebrew/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/opt/pmk/env/global/bin:/Library/Apple/usr/bin', 'PROJ_NETWORK': 'ON', 'GSETTINGS_SCHEMA_DIR': '/opt/homebrew/Caskroom/miniforge/base/envs/ros_kilted/share/glib-2.0/schemas', 'XML_CATALOG_FILES': 'file:///opt/homebrew/Caskroom/miniforge/base/etc/xml/catalog file:///etc/xml/catalog file:///opt/homebrew/Caskroom/miniforge/base/envs/ros_kilted/etc/xml/catalog file:///etc/xml/catalog file:///opt/homebrew/Caskroom/miniforge/base/envs/ros_kilted/etc/xml/catalog file:///etc/xml/catalog file:///opt/homebrew/Caskroom/miniforge/base/envs/ros_kilted/etc/xml/catalog file:///etc/xml/catalog file:///opt/homebrew/Caskroom/miniforge/base/envs/ros_kilted/etc/xml/catalog file:///etc/xml/catalog', 'CONDA_PREFIX': '/opt/homebrew/Caskroom/miniforge/base/envs/ros_kilted', '__CFBundleIdentifier': 'com.apple.Terminal', 'PWD': '/Users/vyacheslav/ros2_ws/build/variant_8_ros', 'COLCON': '1', 'MAMBA_ROOT_PREFIX': '/Users/vyacheslav/micromamba', 'LANG': 'C.UTF-8', 'XPC_FLAGS': '0x0', '_CONDA_ROOT': '/opt/homebrew/Caskroom/miniforge/base', '_CE_M': '', 'XPC_SERVICE_NAME': '0', 'SHLVL': '2', 'HOME': '/Users/vyacheslav', 'ROS_DISTRO': 'kilted', 'HOMEBREW_PREFIX': '/opt/homebrew', 'PYTHONPATH': '/Users/vyacheslav/ros2_ws/build/variant_8_ros/prefix_override:/opt/homebrew/Caskroom/miniforge/base/envs/ros_kilted/lib/python3.12/site-packages/colcon_core/task/python/colcon_distutils_commands:/Users/vyacheslav/ros2_ws/install/variant_8_ros/lib/python3.12/site-packages:/opt/homebrew/Caskroom/miniforge/base/envs/ros_kilted/lib/python/site-packages:/opt/homebrew/Caskroom/miniforge/base/envs/ros_kilted/lib/python3.12/site-packages', 'CONDA_PYTHON_EXE': '/opt/homebrew/Caskroom/miniforge/base/bin/python', 'LOGNAME': 'vyacheslav', 'LC_CTYPE': 'UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'CONDA_DEFAULT_ENV': 'ros_kilted', 'INFOPATH': '/opt/homebrew/share/info:', 'HOMEBREW_CELLAR': '/opt/homebrew/Cellar', 'OSLogRateLimit': '64', 'ROS_ETC_DIR': '/opt/homebrew/Caskroom/miniforge/base/envs/ros_kilted/etc/ros', 'COLORTERM': 'truecolor', '_': '/usr/bin/env'}, 'shell': False}
+[0.420074] (-) TimerEvent: {}
+[0.449378] (variant_8_ros) StdoutLine: {'line': b'running egg_info\n'}
+[0.456834] (variant_8_ros) StdoutLine: {'line': b'creating ../../build/variant_8_ros/variant_8_ros.egg-info\n'}
+[0.456979] (variant_8_ros) StdoutLine: {'line': b'writing ../../build/variant_8_ros/variant_8_ros.egg-info/PKG-INFO\n'}
+[0.457279] (variant_8_ros) StdoutLine: {'line': b'writing dependency_links to ../../build/variant_8_ros/variant_8_ros.egg-info/dependency_links.txt\n'}
+[0.457391] (variant_8_ros) StdoutLine: {'line': b'writing entry points to ../../build/variant_8_ros/variant_8_ros.egg-info/entry_points.txt\n'}
+[0.457493] (variant_8_ros) StdoutLine: {'line': b'writing requirements to ../../build/variant_8_ros/variant_8_ros.egg-info/requires.txt\n'}
+[0.457584] (variant_8_ros) StdoutLine: {'line': b'writing top-level names to ../../build/variant_8_ros/variant_8_ros.egg-info/top_level.txt\n'}
+[0.457688] (variant_8_ros) StdoutLine: {'line': b"writing manifest file '../../build/variant_8_ros/variant_8_ros.egg-info/SOURCES.txt'\n"}
+[0.473497] (variant_8_ros) StdoutLine: {'line': b"reading manifest file '../../build/variant_8_ros/variant_8_ros.egg-info/SOURCES.txt'\n"}
+[0.473584] (variant_8_ros) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[0.473906] (variant_8_ros) StdoutLine: {'line': b"writing manifest file '../../build/variant_8_ros/variant_8_ros.egg-info/SOURCES.txt'\n"}
+[0.473988] (variant_8_ros) StdoutLine: {'line': b'running build\n'}
+[0.474051] (variant_8_ros) StdoutLine: {'line': b'running build_py\n'}
+[0.474128] (variant_8_ros) StdoutLine: {'line': b'creating /Users/vyacheslav/ros2_ws/build/variant_8_ros/build/lib/variant_8_ros\n'}
+[0.474248] (variant_8_ros) StdoutLine: {'line': b'copying variant_8_ros/robot_node.py -> /Users/vyacheslav/ros2_ws/build/variant_8_ros/build/lib/variant_8_ros\n'}
+[0.474644] (variant_8_ros) StdoutLine: {'line': b'copying variant_8_ros/__init__.py -> /Users/vyacheslav/ros2_ws/build/variant_8_ros/build/lib/variant_8_ros\n'}
+[0.474780] (variant_8_ros) StdoutLine: {'line': b'copying variant_8_ros/operator_node.py -> /Users/vyacheslav/ros2_ws/build/variant_8_ros/build/lib/variant_8_ros\n'}
+[0.475091] (variant_8_ros) StdoutLine: {'line': b'copying variant_8_ros/robot_adapter.py -> /Users/vyacheslav/ros2_ws/build/variant_8_ros/build/lib/variant_8_ros\n'}
+[0.475494] (variant_8_ros) StdoutLine: {'line': b'running install\n'}
+[0.477484] (variant_8_ros) StdoutLine: {'line': b'running install_lib\n'}
+[0.485295] (variant_8_ros) StdoutLine: {'line': b'creating /Users/vyacheslav/ros2_ws/install/variant_8_ros/lib/python3.12/site-packages/variant_8_ros\n'}
+[0.485384] (variant_8_ros) StdoutLine: {'line': b'copying /Users/vyacheslav/ros2_ws/build/variant_8_ros/build/lib/variant_8_ros/robot_node.py -> /Users/vyacheslav/ros2_ws/install/variant_8_ros/lib/python3.12/site-packages/variant_8_ros\n'}
+[0.485495] (variant_8_ros) StdoutLine: {'line': b'copying /Users/vyacheslav/ros2_ws/build/variant_8_ros/build/lib/variant_8_ros/__init__.py -> /Users/vyacheslav/ros2_ws/install/variant_8_ros/lib/python3.12/site-packages/variant_8_ros\n'}
+[0.485592] (variant_8_ros) StdoutLine: {'line': b'copying /Users/vyacheslav/ros2_ws/build/variant_8_ros/build/lib/variant_8_ros/operator_node.py -> /Users/vyacheslav/ros2_ws/install/variant_8_ros/lib/python3.12/site-packages/variant_8_ros\n'}
+[0.485701] (variant_8_ros) StdoutLine: {'line': b'copying /Users/vyacheslav/ros2_ws/build/variant_8_ros/build/lib/variant_8_ros/robot_adapter.py -> /Users/vyacheslav/ros2_ws/install/variant_8_ros/lib/python3.12/site-packages/variant_8_ros\n'}
+[0.486016] (variant_8_ros) StdoutLine: {'line': b'byte-compiling /Users/vyacheslav/ros2_ws/install/variant_8_ros/lib/python3.12/site-packages/variant_8_ros/robot_node.py to robot_node.cpython-312.pyc\n'}
+[0.486670] (variant_8_ros) StdoutLine: {'line': b'byte-compiling /Users/vyacheslav/ros2_ws/install/variant_8_ros/lib/python3.12/site-packages/variant_8_ros/__init__.py to __init__.cpython-312.pyc\n'}
+[0.486845] (variant_8_ros) StdoutLine: {'line': b'byte-compiling /Users/vyacheslav/ros2_ws/install/variant_8_ros/lib/python3.12/site-packages/variant_8_ros/operator_node.py to operator_node.cpython-312.pyc\n'}
+[0.487195] (variant_8_ros) StdoutLine: {'line': b'byte-compiling /Users/vyacheslav/ros2_ws/install/variant_8_ros/lib/python3.12/site-packages/variant_8_ros/robot_adapter.py to robot_adapter.cpython-312.pyc\n'}
+[0.487787] (variant_8_ros) StdoutLine: {'line': b'running install_data\n'}
+[0.487884] (variant_8_ros) StdoutLine: {'line': b'creating /Users/vyacheslav/ros2_ws/install/variant_8_ros/share/ament_index/resource_index/packages\n'}
+[0.488027] (variant_8_ros) StdoutLine: {'line': b'copying resource/variant_8_ros -> /Users/vyacheslav/ros2_ws/install/variant_8_ros/share/ament_index/resource_index/packages\n'}
+[0.488154] (variant_8_ros) StdoutLine: {'line': b'copying package.xml -> /Users/vyacheslav/ros2_ws/install/variant_8_ros/share/variant_8_ros\n'}
+[0.488279] (variant_8_ros) StdoutLine: {'line': b'creating /Users/vyacheslav/ros2_ws/install/variant_8_ros/share/variant_8_ros/launch\n'}
+[0.488382] (variant_8_ros) StdoutLine: {'line': b'copying launch/system.launch.py -> /Users/vyacheslav/ros2_ws/install/variant_8_ros/share/variant_8_ros/launch\n'}
+[0.488642] (variant_8_ros) StdoutLine: {'line': b'creating /Users/vyacheslav/ros2_ws/install/variant_8_ros/share/variant_8_ros/config\n'}
+[0.488724] (variant_8_ros) StdoutLine: {'line': b'copying config/params.yaml -> /Users/vyacheslav/ros2_ws/install/variant_8_ros/share/variant_8_ros/config\n'}
+[0.488980] (variant_8_ros) StdoutLine: {'line': b'copying config/cyclonedds.xml -> /Users/vyacheslav/ros2_ws/install/variant_8_ros/share/variant_8_ros/config\n'}
+[0.489234] (variant_8_ros) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.496935] (variant_8_ros) StdoutLine: {'line': b'Copying ../../build/variant_8_ros/variant_8_ros.egg-info to /Users/vyacheslav/ros2_ws/install/variant_8_ros/lib/python3.12/site-packages/variant_8_ros-0.0.1-py3.12.egg-info\n'}
+[0.497869] (variant_8_ros) StdoutLine: {'line': b'running install_scripts\n'}
+[0.513798] (variant_8_ros) StdoutLine: {'line': b'Installing operator_node script to /Users/vyacheslav/ros2_ws/install/variant_8_ros/lib/variant_8_ros\n'}
+[0.513929] (variant_8_ros) StdoutLine: {'line': b'Installing robot_node script to /Users/vyacheslav/ros2_ws/install/variant_8_ros/lib/variant_8_ros\n'}
+[0.514160] (variant_8_ros) StdoutLine: {'line': b"writing list of installed files to '/Users/vyacheslav/ros2_ws/build/variant_8_ros/install.log'\n"}
+[0.521516] (-) TimerEvent: {}
+[0.523188] (variant_8_ros) CommandEnded: {'returncode': 0}
+[0.531302] (variant_8_ros) JobEnded: {'identifier': 'variant_8_ros', 'rc': 0}
+[0.531684] (-) EventReactorShutdown: {}
